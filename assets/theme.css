@@ -1,0 +1,5 @@
+/* Seolapin 색: 기존 사이트 강조색(#9f1f16 / #f06f5d)과 아이콘(하늘, 금장, 산 초록)에서 뽑음. 대비: 라이트 accent/흰 7.83:1, 다크 accent/#141618 6.16:1, on-accent/accent 7.83:1 · 6.6:1 */
+:root{--accent:#9f1f16;--on-accent:#ffffff;--wash-1:#8cc8ee;--wash-2:#e3a84b;--wash-3:#7fae86}
+@media (prefers-color-scheme:dark){:root{--accent:#f06f5d;--on-accent:#1a0806}}
+/* 옛 개인정보 처리방침의 영어·한국어 구분선 */
+.doc.prose hr{border:0;height:1px;margin:24px 0 0;background:var(--separator)}
